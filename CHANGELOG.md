@@ -8,6 +8,23 @@ top section into the GitHub release notes (testers see it in the update pill)
 and puts this whole file on the release repo, so every line is written for the
 trader: what changed for you, not which function moved. -->
 
+## 0.5.3 — 2026-12-01
+
+- New Market page: the session's trend at three timeframes, VWAPs, value areas and volatility for the time of day, in one place.
+- You by market (on Market and Statistics): your $ per trade in each kind of market (trend, value, volatility), so you can see where you make and lose money.
+- Value areas match your chart: full Globex by default, or RTH only (Settings › Instruments › Value areas from). The 5- and 30-day values roll day by day.
+- Coach: two live market lines, the market's regime and its volatility, before and after your first trade. Switch either off in Settings › History & Coach.
+- Coach tooltips are short rows instead of paragraphs.
+- Locks: a stronger lock (like Bad open) now fires before a burst lock instead of waiting behind it, and you get no lock warnings while a lock is already holding you.
+- Locks: a 3-minute gap between locks (set it in Settings), and the burst lock re-arms on your pace.
+- Full Tilt locks only after a losing 15 minutes. Fast trading that isn't losing is an Overtrading alert instead.
+- A lock that was already holding you can no longer slip open.
+- The lock's record survives a PC crash, and one damaged line no longer hides which lock is on.
+- Notion journal pages Keisaku creates carry your template's labels and prompts.
+- Notes: Notion-style shortcuts for selected text.
+- A yellow New badge marks pages, tabs and Settings steps added since your last update.
+- Keisaku reads only the sessions a changed log can touch, so pages update much faster after a trade.
+
 ## 0.5.2 — 2026-11-22
 
 - Statistics › Profile: what is costing you most, ranked by cost, with one thing to try for each. Settings › History shows the top two.
