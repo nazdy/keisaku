@@ -8,6 +8,14 @@ top section into the GitHub release notes (testers see it in the update pill)
 and puts this whole file on the release repo, so every line is written for the
 trader: what changed for you, not which function moved. -->
 
+## 0.5.4 — 2026-12-02
+
+- Environment card: "For you" rows judge your record on each reading (tape, speed, 5m/15m/60m+daily trend, day type), with 1m and 5m ATR next to the suggested stop; the chart folds away.
+- Short tooltips on every Environment reading and on the You by market tabs.
+- Market page: switch between NQ, ES and GC on both the Market view and You by market.
+- Contract roll on non-trading days now follows volume, so fewer sessions land on a thin contract.
+- Anonymous usage stats (which pages and buttons get used, never trades, P&L or accounts) are now on by default. Turn them off any time in Settings > Status > Usage stats.
+
 ## 0.5.3 — 2026-12-01
 
 - New Market page: the session's trend at three timeframes, VWAPs, value areas and volatility for the time of day, in one place.
