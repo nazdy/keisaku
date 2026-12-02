@@ -8,6 +8,16 @@ top section into the GitHub release notes (testers see it in the update pill)
 and puts this whole file on the release repo, so every line is written for the
 trader: what changed for you, not which function moved. -->
 
+## 0.5.5 — 2026-12-03
+
+- Environment card: new **Current volatility** panel beside "For you" showing 5m, 15m and Today (RTH) range against normal, a 3-day backdrop, stop room, and your high-vol record — plus one Extreme volatility pop-up when range holds over 2.5× normal for 20 minutes (toggleable in Settings › History & Coach).
+- Environment card: **Personal market matrix** strip above "For you" ("Right now" intraday and "Today's outlook" at the open) that automatically picks the 1–3 independent market factors that separate your own history out-of-sample, plus red/amber/blue verdict colours ("Worse for you" in red, "Leaning worse" in amber, "Better for you" in blue).
+- Environment card & Market page: live and archived **Dalton day types** (Range day, Breakout that stalls, Trend day, Neutral day) with your entry-time record on "For you" and prior-value choice in Settings › Instruments.
+- Settings › Alerts: toggleable session pop-ups (Closing winners too early, Open check) and a complete session replay timeline.
+- Settings › How it works: new Personal market matrix breakdown showing what feeds it and how it auto-syncs.
+- Locks: a lock refused because you were in a position now retries cleanly the moment you go flat, without post-cooldown ambushes.
+- Usage stats now include anonymous crash reports: when Keisaku or a page fails, the kind of error and where in Keisaku's code it happened, never the message, your trades, P&L or accounts. The same Settings › Status › Usage stats switch turns them off.
+
 ## 0.5.4 — 2026-12-02
 
 - Environment card: "For you" rows judge your record on each reading (tape, speed, 5m/15m/60m+daily trend, day type), with 1m and 5m ATR next to the suggested stop; the chart folds away.
