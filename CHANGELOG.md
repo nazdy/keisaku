@@ -8,6 +8,12 @@ top section into the GitHub release notes (testers see it in the update pill)
 and puts this whole file on the release repo, so every line is written for the
 trader: what changed for you, not which function moved. -->
 
+## 0.5.6 — 2026-12-03
+
+- Environment card: **For you, right now**, **Personal market matrix**, **Day type**, and **Current volatility** (including your usual stop and high-vol record) now populate for ES and GC as well as NQ — both for ES/GC traders and when switching the market toggle.
+- Multi-market and gold traders' ES/GC trade history now feeds **You by market**, **For you**, and **Current volatility** automatically instead of being filtered to your main instrument alone.
+- Market history for NQ, ES and GC now backfills automatically in the background from your Sierra tick files, so volatility percentiles and higher-timeframe context populate without manual setup.
+
 ## 0.5.5 — 2026-12-03
 
 - Environment card: new **Current volatility** panel beside "For you" showing 5m, 15m and Today (RTH) range against normal, a 3-day backdrop, stop room, and your high-vol record — plus one Extreme volatility pop-up when range holds over 2.5× normal for 20 minutes (toggleable in Settings › History & Coach).
