@@ -8,6 +8,14 @@ top section into the GitHub release notes (testers see it in the update pill)
 and puts this whole file on the release repo, so every line is written for the
 trader: what changed for you, not which function moved. -->
 
+## 0.5.7 — 2026-12-09
+
+- Settings › Alerts, cut down: **Pop-ups** holds three switches (Early tell, Tilt meter, Closing winners too early); Bad-day mode sits in **Alert level**. **Alert categories** sets how much each category counts, as before; Keisaku picks the triggers inside them. Each trigger has its own switch under **Advanced: individual triggers**, with a **Leaning ones too** switch.
+- New **Bad-day mode** (on by default, in Alert level): once a day has clearly gone bad (Full tilt, or half your daily limit lost), the rest of the session runs at A lot more with every trigger on, and repeats every 15 minutes while it is still true. One pop-up says when it starts.
+- New **Your lock is waiting** pop-up: when your daily limit is reached but you are holding a position or orders, Keisaku says it cannot lock until you are flat, and again every 3 minutes.
+- New tipping point: **flips straight after a loss in 10 minutes** (stop-and-reverse never passes through flat, so the re-entry counts missed it). It starts off.
+- Journal: **MFE / MAE** on a trade with more than one contract now shows the whole position's best and worst, on the contracts you held at each moment (the one-contract figure is in the (i)). The trade list's MFE no longer counts contracts you had not added yet or had already closed.
+
 ## 0.5.6 — 2026-12-03
 
 - Environment card: **For you, right now**, **Personal market matrix**, **Day type**, and **Current volatility** (including your usual stop and high-vol record) now populate for ES and GC as well as NQ — both for ES/GC traders and when switching the market toggle.
