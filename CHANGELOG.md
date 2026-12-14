@@ -8,9 +8,31 @@ top section into the GitHub release notes (testers see it in the update pill)
 and puts this whole file on the release repo, so every line is written for the
 trader: what changed for you, not which function moved. -->
 
+## 0.5.8 — 2026-12-14
+
+- **Market conditions** is a new alert category: market readings your own history shows cost you (trend, value, VWAP, day type, tape, speed), judged on your results per trade and per session, and only those that are proven. Its Advanced switches control the personal condition alerts and the Extreme volatility pop-up. The records rebuild by themselves outside market hours, so they are ready at the open.
+- **Tape** is now one reading with six states: Extreme, Whippy, Good to trade, Slow trend, Choppy and Calm (little range, no direction; it was "Dead"). Whippy uses your own usual stop, and the card says whether your stop really gets hit more in it, checked on your trades in that market.
+- **ES and gold** are judged against their own tape cut-offs, not Nasdaq's. Switching markets on the dashboard re-reads everything for that market.
+- **History & Coach** (Settings) is reworked: your history, **What is costing you**, and the Coach by message type, with a switch for each line. Settings › Alerts has one pop-up switch per category, and each issue's grade sits in Advanced.
+- Shorter pop-ups and Coach cards; each card's category is a chip after the headline.
+- **You by market** shows this week's value, and judges each kind of market by session as well as by trade.
+- Your **Main** account is now the one account everything follows: the lock judges it and the alerts, history and dashboard watch it. They could split before if the Main changed.
+- Steadier: the dashboard rebuilds apart from the alerts, a lock that ended while Keisaku was closed is released, and a short data gap no longer blanks the day type.
+
+After this update Keisaku re-reads your history once, in the background (a few minutes).
+
 ## 0.5.7 — 2026-12-09
 
-- Settings › Alerts, cut down: **Pop-ups** holds three switches (Early tell, Tilt meter, Closing winners too early); Bad-day mode sits in **Alert level**. **Alert categories** sets how much each category counts, as before; Keisaku picks the triggers inside them. Each trigger has its own switch under **Advanced: individual triggers**, with a **Leaning ones too** switch.
+- Settings › Alerts: **Alert categories** are now the common trading mistakes, as The Mental Game of Trading names them: **Tilt & revenge**, **Fear**, **Greed & overconfidence**, **Impatience & overtrading** and **Overall tilt**. Each is Off / Lower / Standard / Higher / Highest, and the setting picks which of your tipping points speak: Lower only the costliest, Standard the proven ones, Higher the likely ones too, Highest every one. Each row shows what will speak, in your own numbers, with your early tell under the mistake it reads. Every pop-up's title now starts with its category.
+- **Pop-ups** is its own card: Tipping points, Tilt score, Early tell and Closing winners too early, each on or off. Off keeps it on the dashboard, with no pop-up.
+- No more "$X from your lock" heads-ups. A warning about going into a lock is not an alert: the alerts say the actual problem, and the lock acts on its own. Tipping points a lock rule covers now follow their category like the rest.
+- **Answers at any trade frequency, one standard.** The with/without test on trades (`grading.vs_rest`: a group's trades against your others, a dollar figure a trade, read between sessions so no one day carries it) now grades the stop alerts, the Coach's no-stop and widened-stop checks, and every Journal compare group (Clearly / Very likely / Leaning / No sign; "few" under 10 trades, was 20). The Coach's clean-day lines scale to your pace (5 trades at a busy pace, as few as 2 at a slow one). Counts sized to a 40-a-day trader scale to yours, and every Coach check carries a grade (from the grading merge).
+- **Cutting winners shorter as the day goes on** is now judged on winners inside each day (a day's later winners against its earlier ones), from two winners a day, so a trader taking a few trades gets an answer; it needed six winners in one day before. The live Coach line reads a day from as few as two winners at a slow pace.
+- New stop alerts: **No stop working** (Impatience & overtrading) and **Stop widened** (Greed & overconfidence), on each new such trade, against what your days with one have finished. Judged on your trades, not your days (those trades against your others, a dollar figure a trade), with the same grades as every page, so a trader who trades less still gets an answer: Standard speaks at Very likely, Higher at Leaning, Highest every time, saying how sure your history is.
+- **Alert level** now moves every category a step: Less one quieter, More one louder, A lot more two.
+- New **High risk** pop-up (Overall tilt, with Tilt score on): when your alert score reaches the top band, once until it falls back. Higher and Highest say it a band or two earlier.
+- Down on the day, off the high and giving back a green day are no longer categories: they are the result of the mistakes, so they follow your alert level. A setting saved under the old categories carries over to the new one it went into.
+- Each tipping point still has its own switch under **Advanced: each alert**. Bad-day mode sits in **Alert level**.
 - New **Bad-day mode** (on by default, in Alert level): once a day has clearly gone bad (Full tilt, or half your daily limit lost), the rest of the session runs at A lot more with every trigger on, and repeats every 15 minutes while it is still true. One pop-up says when it starts.
 - New **Your lock is waiting** pop-up: when your daily limit is reached but you are holding a position or orders, Keisaku says it cannot lock until you are flat, and again every 3 minutes.
 - New tipping point: **flips straight after a loss in 10 minutes** (stop-and-reverse never passes through flat, so the re-entry counts missed it). It starts off.
