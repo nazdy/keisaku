@@ -8,6 +8,15 @@ top section into the GitHub release notes (testers see it in the update pill)
 and puts this whole file on the release repo, so every line is written for the
 trader: what changed for you, not which function moved. -->
 
+## 0.5.10 — 2026-12-18
+
+- **Down on the day, you can still set up your accounts.** Settings › Accounts now takes a new account as main, copier or independent and lets Main move to it, and Show and Measured still save. Removing an account, making one a backup or raising a limit still waits for the 17:00 ET close.
+- **No locks on, no freeze.** If neither the locks nor the padlock is on, being down no longer freezes Settings: there is nothing to protect.
+- **Bigger picture shows your verdict per row.** For you on the Environment card is split in two: "Your trade" (long or short, stops) and "The market, for you". Each fact is said once, and a volatility row shows only when it says something about you.
+- **Market readings have plain names**, and Best for you / Worst for you add a "Likely" tier for readings that are close but not yet proven. A Try line shows only on proven ones.
+- **Reading your history shows a loader**, and says so when it is stuck instead of spinning.
+- Keisaku runs lighter in the background: a check that could rebuild your whole trade history twice now reads it once.
+
 ## 0.5.9 — 2026-12-18
 
 - **Best for you and Worst for you** on You by market: the market conditions and setups where your session results are clearly better or worse than your normal, drawn as icons with the dollars a session. Only what passes a luck check across every reading tested, and still holds lately, makes the list. "Nothing proven yet" is a real answer.
