@@ -8,6 +8,20 @@ top section into the GitHub release notes (testers see it in the update pill)
 and puts this whole file on the release repo, so every line is written for the
 trader: what changed for you, not which function moved. -->
 
+## 0.5.9 — 2026-12-18
+
+- **Best for you and Worst for you** on You by market: the market conditions and setups where your session results are clearly better or worse than your normal, drawn as icons with the dollars a session. Only what passes a luck check across every reading tested, and still holds lately, makes the list. "Nothing proven yet" is a real answer.
+- **Market readings are judged more carefully.** A market condition that rested on very few sessions could read as proven, so some Market conditions alerts may now speak less often. The tiles on You by market keep their colours.
+- **Keisaku Tape can record your voice** while it records the screen (Settings › Tape recorder › Microphone). The player has a mute, and a shared clip leaves your voice out unless you tick "Include my voice". The video always wins: a microphone problem never stops a recording.
+- **Right now** (Environment card) gives a verdict only when it was proven on sessions it had not seen, shows how often it was right, and says so plainly when you trade too rarely for one. Calm and Choppy describe the tape and never tell you to stop.
+- **Coach tape lines describe, never forbid**: Calm tape, quiet starts and no-direction days are said as they are.
+- The Environment card shows its four tape chips on one row, and Expanded conditions is now one of the For you rows.
+- Patterns in your history are checked on a rolling basis: each session is judged only by what Keisaku knew before it.
+- **Backup & sync** reads a finished day from your other PC, and a day built before its ticks arrived is never kept stale.
+- Tape recordings line up with the session clock (they ran about a second late).
+
+After this update Keisaku re-reads your market history once, in the background (a few minutes).
+
 ## 0.5.8 — 2026-12-14
 
 - **Market conditions** is a new alert category: market readings your own history shows cost you (trend, value, VWAP, day type, tape, speed), judged on your results per trade and per session, and only those that are proven. Its Advanced switches control the personal condition alerts and the Extreme volatility pop-up. The records rebuild by themselves outside market hours, so they are ready at the open.
