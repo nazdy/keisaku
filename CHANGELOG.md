@@ -8,6 +8,15 @@ top section into the GitHub release notes (testers see it in the update pill)
 and puts this whole file on the release repo, so every line is written for the
 trader: what changed for you, not which function moved. -->
 
+## 0.5.11 — 2026-12-19
+
+- **"This market, for you" leads the Environment card.** Your verdict sits on one line with session dollars first, setups have their own tooltips, and when nothing is proven yet you get a quiet tally per direction instead of a verdict.
+- **Bigger picture is shorter.** Collapsed, it is a title line and a row of short readings, each with a good or bad sign where your record grades it.
+- **Today against your typical session is graded only on habits your history proved cost you** (pace, fast re-entries, retries, round trips, your early tell). Other measures still show, without a pass or fail, and until your history is measured nothing is graded.
+- **For you opens instantly on days you have already looked at**, instead of being read again every time.
+- **Day type says "Reading…"** while your record for it is still loading, not "No record yet".
+- Settings › Alerts and Lock rules drop two notes that added nothing.
+
 ## 0.5.10 — 2026-12-18
 
 - **Down on the day, you can still set up your accounts.** Settings › Accounts now takes a new account as main, copier or independent and lets Main move to it, and Show and Measured still save. Removing an account, making one a backup or raising a limit still waits for the 17:00 ET close.
