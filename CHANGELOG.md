@@ -8,6 +8,48 @@ top section into the GitHub release notes (testers see it in the update pill)
 and puts this whole file on the release repo, so every line is written for the
 trader: what changed for you, not which function moved. -->
 
+## 0.5.12 — 2026-12-31
+
+- **Ask your own AI app about your trading.** Settings › Ask Keisaku › In your own AI app connects Claude Desktop, Claude Code, Codex, Gemini CLI, Antigravity, Cursor, VS Code or Windsurf with one click. It is free on Keisaku's side, runs on your own plan, and can only read: it never changes a lock, a setting or your journal. It still answers during a session, with a trade open or a lock on. What it looks up goes to that app's AI company.
+- **See that the connection works.** Copy test prompt gives you a question to paste into your app. Last used shows which app read Keisaku and when, and Recent calls lists what it looked up.
+- **Your own scripts can read Keisaku too.** Switch on Your own scripts for a private address on this PC, with a token and starter code in Python and JavaScript. It is off until you turn it on.
+- **Questions across many sessions.** A connected app or script can now filter your trades by result, side and more, with win rate and profit factor worked out, and read a run of sessions day by day. A built-in cookbook tells it what each figure means.
+- **Ask Keisaku knows what you are asking about.** The chat shows its subject, such as this day, a trade or you overall, with one-click questions for it. The Journal has Ask buttons for a day, trade or week, and searching your notes finds more.
+- **The live tape has seven states**: Extreme volatility, Whippy, Strong trend, Choppy, Slow trend, Calm and Dead. Extreme now ends when the market calms down, while the volatility card still says the day was extreme.
+- **Today against your typical session shows more.** Watching lists habits that may cost you but are not proven, and they never count towards the grade. Win rate and how your winners and losers were handled are listed too.
+- **Timing, on Statistics.** Edge & timing is now Timing: your pace on good and bad days, then money by time of day and trade number, per trade or in total, and each weekday's average session. Faded rows could be chance. Findings moved to Behaviour.
+- **Make main and Retire, on Settings › Accounts.** Both ask first. Make main also asks what the old main becomes. A retired account is no longer judged and hides from today; its past trades stay measured.
+- **You by market: stacking conditions gives one row of figures**: per trade, your usual, win rate, trades a day and how many trades are behind it.
+- **What is costing you lists habits only.** Money results, such as being down on the day, are left out.
+- **Shorter help.** Most notes behind the (i) on the dashboard, Statistics, Market, Journal and Settings are short rows instead of paragraphs. Lock and data warnings stay in view.
+- **The Tape is easier to read.** The line above the video shows the trade, its dollars and points, entry and exit, time held and behaviour. Highlights has a dollar column, filters by winners, losers and what you wrote in the Journal, and no longer shows ladder, lock, alert or snap columns. Alerts and locks are still on the timeline.
+- **Trade notes open with less on top.** The trade is named once, and Stop history lists each stop without the extra line of details.
+- **Alerts say what is wrong and what it costs you.** Each one starts with its kind, such as Tilt & revenge or Bad market conditions, then today's number and your own dollars, then one thing to do. When your history does not prove a cost, the alert says so instead of giving a figure.
+- **A bad day names each new habit.** Once a session has gone bad, Keisaku tells you when something new starts, such as a losing flurry, winners handed back or a bigger size, instead of repeating the same two reminders. At most five new ones an hour.
+- **Lock yourself out for a 5-minute break.** When the Session risk card says Step away, Start 5 min now asks whether to lock live orders for five minutes or only run the timer. Nothing locks until you confirm, it comes off by itself, and it never shortens a lock that is already on. Settings open again when it ends. It needs your locks on and the padlock allowed.
+- **Alerts and pop-ups now mean two different things.** An alert is a Windows notification. A pop-up shows on the dashboard. Each row in Settings › Alerts is Alert + Pop-up, Pop-up only or Off.
+- **Risk, stop & exit management** is shorter to read: “Did you keep risk in line?” leads with three figures, with the rest under Show details. Grades allow for lopsided results. Very tight stops count with at least a third of your usual stop risk, and the tooltip tells you how often. Widening and holding past your first stop are compared with closing 0.05 tR beyond it.
+- **Risk, stop & exit management, on Statistics › Trade management.** Shows whether cutting losers, closing winners early, or moving or widening your stop paid, against leaving each trade alone. Every trade counts once, measured against the risk it planned, with the dollars beside it, and it says how sure it is. The first time you open it, it reads your older sessions in the background and shows how many are left.
+- **Stop widened is judged against your own first stop.** The pop-up and the Coach line now ask whether widening paid against leaving that stop alone, not against your other trades. Moving a stop away counts only when it puts more at risk than you planned.
+- **Planned risk counts the whole first order.** An order that filled in pieces was read as only its first piece, so trades looked riskier than planned and winners handed back too small. Time with no stop on part of a trade now reads as unknown risk.
+- **The Journal says so when price went past your first stop** and you were still in, with what that made or cost. It no longer judges that close as if the stop had held.
+- **Locks react faster while Keisaku is busy** measuring or rebuilding pages. On Strong, waking your PC from sleep no longer makes Keisaku think it was stopped.
+- **"This market, for you" is now one shorter box.** It shows the overall call, the one setup that matters most if you go long and if you go short, and the readings that matter most for you right now, each with its dollars a session and how many trades are behind it. Readings in the box are no longer repeated underneath. The card also says which VWAP it means: 24H, RTH, Weekly or Monthly.
+- **The Balance tile in Bigger picture names what it judges.** It could show your result for the last 3 days' value under "1 of 3 frames". Each reading now has its own verdict.
+- Market readings and alerts now name the 24H VWAP, RTH VWAP, Weekly VWAP or Monthly VWAP they use.
+- **The Coach explains more.** Short notes on trading without a stop, widening a stop and getting out early, shown only when your own history says the habit costs you. Ask Keisaku has new trading-psychology insights too.
+- **Your readings is easier to scan.** On You by market, each reading's name now stands out from the rows under it, and each reading sits apart from the next. Four names are clearer: Timeframes in balance, Market state, Overnight volatility so far and Size of 1m moves.
+- **Advice that fits the problem.** Pop-ups and Coach lines now give one small act for what is going wrong, instead of "slow down" or "stand up for five minutes". Where your history has your own number, such as your pace on your best days, the line says it. When alerts fire has not changed.
+- **"This market, for you" waits until it has read everything.** Just after a start it could show a verdict from only some of the readings, and then change it. Now it says "Reading your history" until the full answer is ready.
+- **"Better for you" must still be true lately.** A market reading, and "This market, for you: Leans better", now counts as better only while your newest sessions still show it, as worse always did. Settings › History has a switch, Better must still hold. The Coach and the Environment card now count the same readings.
+- **"This market, for you" suggests half size only when your own results back it.** Until your last sessions show that a market leaning worse really is worse for you, it shows the lean and gives no advice on size. Proven lines only, in Settings, asks for full proof first, as it does for the Coach.
+- **Setup asks whether to show advice that is likely but not yet proven on your history**, and suggests Yes or No from how many sessions you have. If you already use Keisaku, your setting stays as it is.
+- **Market readings now ask whether you make money there**, not only whether it is worse than usual. A market that is worse for you but still pays is amber, says "still pays", no longer tells you to trade half size, and alerts you only at Also likely. Best for you and the "Your kind of market" pop-up are now only for markets where you make money. A market that is better than usual is blue, unless you still lose money there: losing less than usual gets no colour.
+- **The dashboard shows your last 10 sessions** (it was 7 calendar days, so about 5). The days sit on one row that scrolls sideways when the window is narrow. Settings › History › Advanced changes the number.
+- **The dashboard keeps up.** For you and Current volatility on finished days are no longer read again every minute, the session in progress is read first, and the day type no longer re-reads weeks of bars every minute, so the page refreshes in a second or two instead of up to a minute.
+- **Past days are there right after a restart.** For you and Current volatility on finished days are now saved on your PC, so they show within seconds instead of being worked out again over several minutes. If something they depend on changes, the card says "Updating", or "updates after 17:00 ET" during the cash session, instead of showing an old number.
+- **Switching days is much faster.** Keisaku reads the days on the page ahead of time, outside the cash session, newest first and then your other markets, and uses less memory doing it. A day you click is read before the ones it is reading ahead, and never twice at once.
+
 ## 0.5.11 — 2026-12-19
 
 - **"This market, for you" leads the Environment card.** Your verdict sits on one line with session dollars first, setups have their own tooltips, and when nothing is proven yet you get a quiet tally per direction instead of a verdict.
@@ -880,8 +922,7 @@ Keisaku learns from **your** trading, and from nobody else's.
   day has gone on each side, and which side you're on today. If nothing has,
   it says so rather than guess. It works on a few trades a day, too. One
   reading is checked on its own first: how high your behavioural risk ran
-  over your opening trades, which the developer's own research named before
-  looking at your history.
+  over your opening trades, chosen before looking at your history.
 - **Your whole history, every account.** Measuring your history now reads
   every account in your logs, including ones you hide from the dashboard, so
   hiding an old account no longer shrinks what Keisaku learns from. After
